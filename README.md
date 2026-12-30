@@ -1,5 +1,7 @@
 # My projects
 
+Live site: https://blackswift7.github.io/parastook.github.io/
+
 A static site that shows saved results from two projects:
 
 - [Enterprise Search](https://github.com/blackswift7/Enterprise-Search)
