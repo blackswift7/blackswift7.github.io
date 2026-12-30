@@ -1,0 +1,365 @@
+[
+ {
+  "question": "How long do contractor accounts last before they expire?",
+  "status": "answered",
+  "answer": "30 days",
+  "parts": null,
+  "citations": [
+   {
+    "doc_id": "demo-access-policy",
+    "title": "Contractor Access Policy",
+    "source_type": "confluence",
+    "ordinal": 1.0,
+    "start": 105,
+    "end": 112,
+    "quote": "30 days",
+    "passage": "# Contractor Access Policy Owner: Security Operations. Status: current. Contractor accounts expire after 30 days by default. A manager can renew the account once for another 30 days. Contractors must use a hardware security key to sign in. SMS codes are not accepted. Access to production databases is never granted to contractors. Requests for an exception go to the security lead."
+   }
+  ],
+  "closest_documents": [],
+  "missed": false
+ },
+ {
+  "question": "How long are nightly backups kept, and who must approve a restore to production?",
+  "status": "answered",
+  "answer": "1. 35 days [1]\n2. the database lead [2]",
+  "parts": [
+   {
+    "question": "How long are nightly backups kept?",
+    "answer": "35 days",
+    "citation": 1
+   },
+   {
+    "question": "who must approve a restore to production?",
+    "answer": "the database lead",
+    "citation": 2
+   }
+  ],
+  "citations": [
+   {
+    "doc_id": "demo-backups",
+    "title": "Backup and Restore Runbook",
+    "source_type": "confluence",
+    "ordinal": 1.0,
+    "start": 152,
+    "end": 159,
+    "quote": "35 days",
+    "passage": "# Backup and Restore Runbook Full database backups run every night at 02:00 UTC. Incremental backups run every 15 minutes. Nightly backups are kept for 35 days. Restore tests are run on the first Tuesday of each month. A restore to production requires approval from the database lead."
+   },
+   {
+    "doc_id": "demo-backups",
+    "title": "Backup and Restore Runbook",
+    "source_type": "confluence",
+    "ordinal": 1.0,
+    "start": 266,
+    "end": 283,
+    "quote": "the database lead",
+    "passage": "# Backup and Restore Runbook Full database backups run every night at 02:00 UTC. Incremental backups run every 15 minutes. Nightly backups are kept for 35 days. Restore tests are run on the first Tuesday of each month. A restore to production requires approval from the database lead."
+   }
+  ],
+  "closest_documents": [],
+  "missed": false
+ },
+ {
+  "question": "What is the default wait time, and how does it differ between hosted and dedicated tiers?",
+  "status": "answered",
+  "answer": "1. 5 ms for Hosted [1]\n2. 10 ms for Dedicated [2]",
+  "parts": [
+   {
+    "question": "What is the default wait time for the hosted tier?",
+    "answer": "5 ms for Hosted",
+    "citation": 1
+   },
+   {
+    "question": "What is the default wait time for the dedicated tier?",
+    "answer": "10 ms for Dedicated",
+    "citation": 2
+   }
+  ],
+  "citations": [
+   {
+    "doc_id": "demo-batching",
+    "title": "Request batching: default wait time by tier",
+    "source_type": "github",
+    "ordinal": 1.0,
+    "start": 127,
+    "end": 142,
+    "quote": "5 ms for Hosted",
+    "passage": "# Request batching The batching service groups small requests before it sends them to a model server. The default wait time is 5 ms for Hosted and 10 ms for Dedicated. Operators can change the value per deployment. A batch closes early when it reaches 32 requests."
+   },
+   {
+    "doc_id": "demo-batching",
+    "title": "Request batching: default wait time by tier",
+    "source_type": "github",
+    "ordinal": 1.0,
+    "start": 147,
+    "end": 166,
+    "quote": "10 ms for Dedicated",
+    "passage": "# Request batching The batching service groups small requests before it sends them to a model server. The default wait time is 5 ms for Hosted and 10 ms for Dedicated. Operators can change the value per deployment. A batch closes early when it reaches 32 requests."
+   }
+  ],
+  "closest_documents": [],
+  "missed": false
+ },
+ {
+  "question": "How long did the INC-2087 outage last?",
+  "status": "answered",
+  "answer": "19 minutes",
+  "parts": null,
+  "citations": [
+   {
+    "doc_id": "demo-inc-2087",
+    "title": "INC-2087 Checkout outage caused by a database failover",
+    "source_type": "jira",
+    "ordinal": 1.0,
+    "start": 222,
+    "end": 232,
+    "quote": "19 minutes",
+    "passage": "# INC-2087 Checkout outage Date: 2025-06-02. Severity: 1. Customers could not complete payment in the checkout service. INC-2087 was caused by a failed database failover in the Frankfurt region. The INC-2087 outage lasted 19 minutes. The team pinned the primary database and scheduled a failover drill."
+   }
+  ],
+  "closest_documents": [],
+  "missed": false
+ },
+ {
+  "question": "What caused the INC-2041 outage?",
+  "status": "insufficient_evidence",
+  "answer": null,
+  "parts": null,
+  "citations": [],
+  "closest_documents": [
+   {
+    "doc_id": "demo-inc-2041",
+    "source_type": "jira",
+    "title": "INC-2041 Checkout outage caused by an expired certificate",
+    "passage": "# INC-2041 Checkout outage Date: 2025-03-11. Severity: 1. Customers could not complete payment in the checkout service. INC-2041 was caused by an expired TLS certificate on the payment gateway. The INC-2041 outage lasted 47 minutes. The team renewed the certificate and added an alert that fires 21 days before expiry.",
+    "ordinal": 1.0
+   },
+   {
+    "doc_id": "demo-inc-2087",
+    "source_type": "jira",
+    "title": "INC-2087 Checkout outage caused by a database failover",
+    "passage": "# INC-2087 Checkout outage Date: 2025-06-02. Severity: 1. Customers could not complete payment in the checkout service. INC-2087 was caused by a failed database failover in the Frankfurt region. The INC-2087 outage lasted 19 minutes. The team pinned the primary database and scheduled a failover drill.",
+    "ordinal": 1.0
+   }
+  ],
+  "missed": true
+ },
+ {
+  "question": "What is the daily meal allowance under the 2025 policy?",
+  "status": "answered",
+  "answer": "60 euros",
+  "parts": null,
+  "citations": [
+   {
+    "doc_id": "demo-expense-2025",
+    "title": "Travel and Expense Policy 2025",
+    "source_type": "google_drive",
+    "ordinal": 1.0,
+    "start": 133,
+    "end": 141,
+    "quote": "60 euros",
+    "passage": "# Travel and Expense Policy 2025 Status: current. Effective from 1 February 2025. Under the 2025 policy, the daily meal allowance is 60 euros. Hotel stays are reimbursed up to 180 euros per night. Employees must submit receipts within 21 days of the end of the trip."
+   }
+  ],
+  "closest_documents": [],
+  "missed": false
+ },
+ {
+  "question": "How long do vendor support accounts last?",
+  "status": "answered",
+  "answer": "72 hours",
+  "parts": null,
+  "citations": [
+   {
+    "doc_id": "demo-vendor-access",
+    "title": "Vendor Support Access Policy",
+    "source_type": "confluence",
+    "ordinal": 1.0,
+    "start": 113,
+    "end": 121,
+    "quote": "72 hours",
+    "passage": "# Vendor Support Access Policy Owner: Security Operations. Status: current. Vendor support accounts expire after 72 hours. They are opened for a single support ticket and cannot be renewed. Every vendor session is recorded, and recordings are kept for 180 days."
+   }
+  ],
+  "closest_documents": [],
+  "missed": false
+ },
+ {
+  "question": "When does the on-call rotation start?",
+  "status": "answered",
+  "answer": "Monday",
+  "parts": null,
+  "citations": [
+   {
+    "doc_id": "demo-on-call",
+    "title": "On-call Handbook",
+    "source_type": "confluence",
+    "ordinal": 1.0,
+    "start": 70,
+    "end": 76,
+    "quote": "Monday",
+    "passage": "# On-call Handbook Each on-call rotation lasts one week and starts on Monday at 10:00 UTC. The primary engineer must acknowledge a page within 5 minutes. An unacknowledged page goes to the secondary engineer. Engineers receive one day off after a rotation with a severity 1 incident."
+   }
+  ],
+  "closest_documents": [],
+  "missed": false
+ },
+ {
+  "question": "How quickly must the primary engineer acknowledge a page?",
+  "status": "insufficient_evidence",
+  "answer": null,
+  "parts": null,
+  "citations": [],
+  "closest_documents": [
+   {
+    "doc_id": "demo-on-call",
+    "source_type": "confluence",
+    "title": "On-call Handbook",
+    "passage": "# On-call Handbook Each on-call rotation lasts one week and starts on Monday at 10:00 UTC. The primary engineer must acknowledge a page within 5 minutes. An unacknowledged page goes to the secondary engineer. Engineers receive one day off after a rotation with a severity 1 incident.",
+    "ordinal": 1.0
+   },
+   {
+    "doc_id": "demo-inc-2087",
+    "source_type": "jira",
+    "title": "INC-2087 Checkout outage caused by a database failover",
+    "passage": "# INC-2087 Checkout outage Date: 2025-06-02. Severity: 1. Customers could not complete payment in the checkout service. INC-2087 was caused by a failed database failover in the Frankfurt region. The INC-2087 outage lasted 19 minutes. The team pinned the primary database and scheduled a failover drill.",
+    "ordinal": 1.0
+   },
+   {
+    "doc_id": "demo-onboarding",
+    "source_type": "slack",
+    "title": "New starter checklist discussion",
+    "passage": "Priya: Reminder for managers. New employees receive their laptop three business days before the start date. Jonas: Security training must be completed within the first 14 days. Priya: Yes, and accounts are locked if the training is not finished by then.",
+    "ordinal": 1.0
+   }
+  ],
+  "missed": true
+ },
+ {
+  "question": "When is the web app released?",
+  "status": "answered",
+  "answer": "every Wednesday",
+  "parts": null,
+  "citations": [
+   {
+    "doc_id": "demo-release",
+    "title": "Release process for the web app",
+    "source_type": "linear",
+    "ordinal": 1.0,
+    "start": 58,
+    "end": 73,
+    "quote": "every Wednesday",
+    "passage": "# Release process for the web app The web app is released every Wednesday. The release branch is cut on Tuesday at 16:00 UTC. A release needs two approvals. One approval must come from the quality team. Hotfixes can ship on any day after approval from the engineering manager on duty."
+   }
+  ],
+  "closest_documents": [],
+  "missed": false
+ },
+ {
+  "question": "Who approves hotfixes?",
+  "status": "insufficient_evidence",
+  "answer": null,
+  "parts": null,
+  "citations": [],
+  "closest_documents": [
+   {
+    "doc_id": "demo-release",
+    "source_type": "linear",
+    "title": "Release process for the web app",
+    "passage": "# Release process for the web app The web app is released every Wednesday. The release branch is cut on Tuesday at 16:00 UTC. A release needs two approvals. One approval must come from the quality team. Hotfixes can ship on any day after approval from the engineering manager on duty.",
+    "ordinal": 1.0
+   }
+  ],
+  "missed": true
+ },
+ {
+  "question": "Which export format did Alder Logistics ask for?",
+  "status": "answered",
+  "answer": "Parquet",
+  "parts": null,
+  "citations": [
+   {
+    "doc_id": "demo-customer-call",
+    "title": "Customer call notes: Alder Logistics",
+    "source_type": "fireflies",
+    "ordinal": 1.0,
+    "start": 92,
+    "end": 99,
+    "quote": "Parquet",
+    "passage": "Meeting notes, Alder Logistics quarterly review. Alder Logistics asked for a data export in Parquet format. The product team committed to deliver the export by 30 September 2025. The customer reported that dashboard loading is slow on Monday mornings. No deadline was agreed for the dashboard work."
+   }
+  ],
+  "closest_documents": [],
+  "missed": false
+ },
+ {
+  "question": "When must security training be completed?",
+  "status": "answered",
+  "answer": "within the first 14 days",
+  "parts": null,
+  "citations": [
+   {
+    "doc_id": "demo-onboarding",
+    "title": "New starter checklist discussion",
+    "source_type": "slack",
+    "ordinal": 1.0,
+    "start": 151,
+    "end": 175,
+    "quote": "within the first 14 days",
+    "passage": "Priya: Reminder for managers. New employees receive their laptop three business days before the start date. Jonas: Security training must be completed within the first 14 days. Priya: Yes, and accounts are locked if the training is not finished by then."
+   }
+  ],
+  "closest_documents": [],
+  "missed": false
+ },
+ {
+  "question": "What is the parental leave policy?",
+  "status": "insufficient_evidence",
+  "answer": null,
+  "parts": null,
+  "citations": [],
+  "closest_documents": [
+   {
+    "doc_id": "demo-expense-2024",
+    "source_type": "google_drive",
+    "title": "Travel and Expense Policy 2024 (superseded)",
+    "passage": "# Travel and Expense Policy 2024 Status: superseded by the 2025 policy on 1 February 2025. Under the 2024 policy, the daily meal allowance was 45 euros. Hotel stays were reimbursed up to 140 euros per night.",
+    "ordinal": 1.0
+   },
+   {
+    "doc_id": "demo-expense-2025",
+    "source_type": "google_drive",
+    "title": "Travel and Expense Policy 2025",
+    "passage": "# Travel and Expense Policy 2025 Status: current. Effective from 1 February 2025. Under the 2025 policy, the daily meal allowance is 60 euros. Hotel stays are reimbursed up to 180 euros per night. Employees must submit receipts within 21 days of the end of the trip.",
+    "ordinal": 1.0
+   },
+   {
+    "doc_id": "demo-vendor-access",
+    "source_type": "confluence",
+    "title": "Vendor Support Access Policy",
+    "passage": "# Vendor Support Access Policy Owner: Security Operations. Status: current. Vendor support accounts expire after 72 hours. They are opened for a single support ticket and cannot be renewed. Every vendor session is recorded, and recordings are kept for 180 days.",
+    "ordinal": 1.0
+   }
+  ],
+  "missed": false
+ },
+ {
+  "question": "What is the office Wi-Fi password?",
+  "status": "insufficient_evidence",
+  "answer": null,
+  "parts": null,
+  "citations": [],
+  "closest_documents": [],
+  "missed": false
+ },
+ {
+  "question": "Who is the chief executive?",
+  "status": "insufficient_evidence",
+  "answer": null,
+  "parts": null,
+  "citations": [],
+  "closest_documents": [],
+  "missed": false
+ }
+]

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parastoo Kafili | My projects</title>
+  <meta name="description" content="Two document projects by Parastoo Kafili: cited enterprise search and contract data extraction.">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <script src="assets/theme.js"></script>
+  <link rel="stylesheet" href="assets/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="navbar border-bottom">
+    <div class="container-fluid wrap px-3 px-md-4">
+      <span class="fw-semibold">Parastoo Kafili</span>
+      <div class="d-flex gap-2"><a class="btn btn-sm btn-quiet" href="https://github.com/blackswift7">GitHub</a><button id="theme" class="btn btn-sm btn-quiet" type="button">Dark mode</button></div>
+    </div>
+  </header>
+  <main id="main" class="container-fluid wrap px-3 px-md-4 py-4 py-md-5">
+    <h1 class="mb-3">My projects</h1>
+    <p class="lead-text mb-4 mb-md-5">Two Python systems that read documents and show you the exact text behind each answer. Open one to try it with saved results.</p>
+    <div class="row g-4">
+      <div class="col-lg-6">
+        <article class="project">
+          <h2 class="mb-2"><a href="enterprise-search/">Enterprise Search</a></h2>
+          <p class="mb-4">Ask a question about company documents. You get a quoted answer, or no answer when the evidence is missing.</p>
+          <div class="sheet">
+            <p class="asked mb-2">How long are nightly backups kept?</p>
+            <p class="mb-0">Incremental backups run every 15 minutes. Nightly backups are kept for <mark>35 days</mark>. Restore tests are run on the first Tuesday of each month.</p>
+          </div>
+          <span class="open-label" aria-hidden="true">Open Enterprise Search</span>
+        </article>
+      </div>
+      <div class="col-lg-6">
+        <article class="project contracts">
+          <h2 class="mb-2"><a href="document-intelligence/">Document Intelligence</a></h2>
+          <p class="mb-4">Turn a contract PDF into five checked fields. A value the contract does not support is withheld.</p>
+          <div class="sheet">
+            <p class="asked mb-2">Governing law: Massachusetts</p>
+            <p class="mb-0">This Agreement shall be construed and enforced and interpreted in accordance with and <mark>governed by the laws of the Commonwealth of Massachusetts</mark> without reference to principles…</p>
+          </div>
+          <span class="open-label" aria-hidden="true">Open Document Intelligence</span>
+        </article>
+      </div>
+    </div>
+
+  </main>
+</body>
+</html>

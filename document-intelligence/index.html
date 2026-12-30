@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Document Intelligence | Parastoo Kafili</title>
+  <meta name="description" content="Contract fields extracted from PDFs and checked against the page text.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <script src="../assets/theme.js"></script>
+  <link rel="stylesheet" href="../assets/bootstrap.min.css">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="page.js" defer></script>
+</head>
+<body class="contracts">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="navbar border-bottom">
+    <div class="container-fluid wrap px-3 px-md-4">
+      <a class="fw-semibold" href="../">My projects</a>
+      <div class="d-flex gap-2"><button id="theme" class="btn btn-sm btn-quiet" type="button">Dark mode</button></div>
+    </div>
+  </header>
+  <main id="main" class="container-fluid wrap px-3 px-md-4 py-4 py-md-5">
+    <h1 class="mb-3">Document Intelligence</h1>
+    <p class="lead-text mb-2">Pick a contract and check each extracted field against the page text that supports it.</p>
+    <p class="text-body-secondary prose mb-4">These are saved results from one real run. The four company contracts are public four-page agreements from the project's development sample. The model does not run on this page.</p>
+    <h2 id="pick" class="h5 mb-3">Contracts</h2>
+    <div id="contracts" class="d-flex flex-wrap gap-2 mb-4" role="group" aria-labelledby="pick"></div>
+    <section aria-labelledby="contract-title">
+      <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2"><h2 id="contract-title" class="h3 mb-1">Loading contracts…</h2><p id="count" class="fw-semibold mb-0"></p></div>
+      <p id="note" class="text-body-secondary prose mb-3"></p>
+      <div class="row g-3 align-items-start">
+        <div class="col-lg-6"><section class="card" aria-labelledby="field-title"><div class="card-header bg-transparent py-3"><h3 id="field-title" class="h6 mb-0">Extracted fields</h3></div><div id="fields"></div></section></div>
+        <div class="col-lg-6">
+          <section id="source" class="card" aria-labelledby="source-title">
+            <div class="card-header bg-transparent py-2 d-flex flex-wrap align-items-center justify-content-between gap-2"><h3 id="source-title" class="h6 mb-0 py-2">Contract text</h3><nav id="pages" class="d-flex flex-wrap gap-2" aria-label="Contract pages"></nav></div>
+            <div class="card-body"><p id="source-caption" class="small text-body-secondary mb-2"></p><pre id="text" class="document mb-0" role="region" aria-label="Page text" tabindex="0"></pre></div>
+          </section>
+          <details class="card mt-3"><summary class="p-3 fw-semibold">Accepted JSON</summary><pre id="json" class="code card-body pt-0 mb-0 small"></pre></details>
+        </div>
+      </div>
+    </section>
+    <div class="row g-4 g-lg-5 mt-4">
+      <section class="col-lg-6"><h2 class="h4 mb-3">How it works</h2>
+        <ol class="prose">
+          <li class="mb-2">Text is read from the PDF, or from page images with OCR.</li>
+          <li class="mb-2">The most relevant passages for each field are selected from the whole contract.</li>
+          <li class="mb-2">A small local language model fills in four fields. Text rules find the renewal notice.</li>
+          <li>Each value is checked against the contract. Values without support are withheld.</li>
+        </ol>
+        <a class="btn btn-primary" href="https://github.com/blackswift7/document-intelligence-pipeline">View the code on GitHub</a>
+      </section>
+      <section class="col-lg-6"><h2 class="h4 mb-3">Results on 40 development contracts</h2>
+        <table class="table table-numbers"><thead class="visually-hidden"><tr><th scope="col">Measure</th><th scope="col">Result</th></tr></thead><tbody>
+          <tr><td>F1, first version</td><td>58.8%</td></tr>
+          <tr><td>F1, current version</td><td>74.1%</td></tr>
+          <tr><td>Precision, current version</td><td>74.6%</td></tr>
+          <tr><td>Recall, current version</td><td>73.6%</td></tr>
+        </tbody></table>
+        <p class="text-body-secondary prose mb-0">About a quarter of the answers are still wrong, so a person should review them. The current version has not been run on the 102 held-out contracts.</p>
+      </section>
+    </div>
+    <p class="small text-body-secondary prose mt-5 mb-0">Contract text comes from <a href="https://www.atticusprojectai.org/cuad/">CUAD v1</a> by The Atticus Project, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The text was extracted from the PDFs, and the extracted fields were added. A fifth four-page contract is left out because it contains a consultant's address.</p>
+
+  </main>
+</body>
+</html>

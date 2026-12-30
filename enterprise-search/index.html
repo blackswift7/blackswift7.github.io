@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enterprise Search | Parastoo Kafili</title>
+  <meta name="description" content="Cited answers from company documents, with the supporting text highlighted.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <script src="../assets/theme.js"></script>
+  <link rel="stylesheet" href="../assets/bootstrap.min.css">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="page.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="navbar border-bottom">
+    <div class="container-fluid wrap px-3 px-md-4">
+      <a class="fw-semibold" href="../">My projects</a>
+      <div class="d-flex gap-2"><button id="theme" class="btn btn-sm btn-quiet" type="button">Dark mode</button></div>
+    </div>
+  </header>
+  <main id="main" class="container-fluid wrap px-3 px-md-4 py-4 py-md-5">
+    <h1 class="mb-3">Enterprise Search</h1>
+    <p class="lead-text mb-2">Pick a question about a small set of company documents. Every answer is quoted from a source you can check.</p>
+    <p class="text-body-secondary prose mb-4">These are saved results from one real run over 12 invented documents. All 16 questions are shown, including the three it should have answered but did not. The models do not run on this page.</p>
+    <div class="row g-4 align-items-start">
+      <section class="col-lg-4" aria-labelledby="pick"><h2 id="pick" class="h5 mb-3">Questions</h2><div id="questions" class="picker questions"></div></section>
+      <section class="col-lg-8 stay" aria-labelledby="question">
+        <h2 id="question" class="h4 mb-3">Loading results…</h2>
+        <div id="result" aria-live="polite"></div>
+      </section>
+    </div>
+    <div class="row g-4 g-lg-5 mt-4">
+      <section class="col-lg-6"><h2 class="h4 mb-3">How it works</h2>
+        <ol class="prose">
+          <li class="mb-2">Documents are split into short overlapping passages and indexed for keyword search (BM25).</li>
+          <li class="mb-2">A question answering model reads the best passages and copies an answer from them.</li>
+          <li class="mb-2">A second model reads the same evidence. If the checks fail, no answer is given.</li>
+          <li>The answer is shown with its exact position in the source.</li>
+        </ol>
+        <a class="btn btn-primary" href="https://github.com/blackswift7/Enterprise-Search">View the code on GitHub</a>
+      </section>
+      <section class="col-lg-6"><h2 class="h4 mb-3">Benchmark results</h2>
+        <table class="table table-numbers"><thead class="visually-hidden"><tr><th scope="col">Measure</th><th scope="col">Result</th></tr></thead><tbody>
+          <tr><td>Reference documents found in the first ten passages, 184 test questions</td><td>63.3%</td></tr>
+          <tr><td>P95 search time, before and after shortening the query (approximate)</td><td>6.9 s to 2.7 s</td></tr>
+          <tr><td>Complete and correct answers, 43 development questions</td><td>3</td></tr>
+          <tr><td>Supported but incomplete answers</td><td>3</td></tr>
+          <tr><td>Unsupported or incorrect answers</td><td>4</td></tr>
+          <tr><td>No answer given</td><td>33</td></tr>
+        </tbody></table>
+        <p class="text-body-secondary prose mb-0">Measured on EnterpriseRAG-Bench, 511,958 synthetic documents. This is much harder than the examples above. Search is usable, and the answer stage is still weak.</p>
+      </section>
+    </div>
+
+  </main>
+</body>
+</html>

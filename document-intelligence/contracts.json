@@ -1,0 +1,446 @@
+[
+ {
+  "label": "Invented example",
+  "note": "An invented contract with two planted mistakes: a wrong governing law and a notice period written as text.",
+  "source_id": null,
+  "origin": "Planted values",
+  "pages": [
+   {
+    "page": 1,
+    "text": "SERVICES AGREEMENT\n\nThis Services Agreement is made as of June 3, 2024, by and between Northline Studio LLC and Harbor Systems Inc.\n\nThe parties agree to provide creative production services."
+   },
+   {
+    "page": 2,
+    "text": "GOVERNING LAW AND RENEWAL\n\nThis agreement shall be governed by the laws of New York. The parties agree to venue in California.\n\nThe term will renew unless a party gives 60 days written notice."
+   }
+  ],
+  "audit": {
+   "accepted": {
+    "document_name": "Services Agreement",
+    "parties": [
+     "Northline Studio LLC",
+     "Harbor Systems Inc."
+    ],
+    "agreement_date": "2024-06-03",
+    "governing_law": null,
+    "renewal_notice_period": null
+   },
+   "fields": {
+    "document_name": {
+     "status": "verified",
+     "value": "Services Agreement",
+     "candidate": "Services Agreement",
+     "evidence": {
+      "page": 1,
+      "quote": "SERVICES AGREEMENT"
+     },
+     "reason": null
+    },
+    "parties": {
+     "status": "verified",
+     "value": [
+      "Northline Studio LLC",
+      "Harbor Systems Inc."
+     ],
+     "candidate": [
+      "Northline Studio LLC",
+      "Harbor Systems Inc."
+     ],
+     "evidence": {
+      "page": 1,
+      "quote": "by and between Northline Studio LLC and Harbor Systems Inc."
+     },
+     "reason": null
+    },
+    "agreement_date": {
+     "status": "verified",
+     "value": "2024-06-03",
+     "candidate": "2024-06-03",
+     "evidence": {
+      "page": 1,
+      "quote": "made as of June 3, 2024"
+     },
+     "reason": null
+    },
+    "governing_law": {
+     "status": "unsupported",
+     "value": null,
+     "candidate": "California",
+     "evidence": null,
+     "reason": "no_supported_page_witness"
+    },
+    "renewal_notice_period": {
+     "status": "invalid",
+     "value": null,
+     "candidate": {
+      "value": "60",
+      "unit": "days"
+     },
+     "evidence": null,
+     "reason": "int_type"
+    }
+   },
+   "unexpected_fields": []
+  },
+  "withheld": {}
+ },
+ {
+  "label": "Domini Advisor Trust",
+  "note": "Sponsorship agreement, 2005",
+  "source_id": "dominiadvisortrust02182005ex99h2sponsorshipagreement",
+  "origin": "Qwen2.5 1.5B and notice rules",
+  "pages": [
+   {
+    "page": 1,
+    "text": "Exhibit h(2)\nSPONSORSHIP AGREEMENT\n\nSPONSORSHIP AGREEMENT, dated as of February 4, 2005, by and between\nDomini Advisor Trust, a Massachusetts business trust (the \"Trust\"), and Domini\nSocial Investments LLC, a Massachusetts limited liability company (\"Domini\" or\nthe \"Sponsor\").\nW I T N E S S E T H:\nWHEREAS, the Trust is engaged in business as an open-end investment\ncompany registered under the Investment Company Act of 1940, as amended, and\nconsists of one or more series; and\nWHEREAS, the Trust desires to enter into this Agreement with respect to\nits current and future series; and\nWHEREAS, the Trust wishes to engage Domini to provide certain\noversight, administrative and management services, and Domini is willing to\nprovide such oversight, administrative and management services to the Trust on\nthe terms and conditions hereinafter set forth;\nNOW, THEREFORE, in consideration of the mutual covenants and agreements\nof the parties hereto as herein set forth, the parties covenant and agree as\nfollows:\n1. Duties of the Sponsor. Subject to the direction and control of the\nBoard of Trustees of the Trust, the Sponsor shall perform such oversight,\nadministrative and management services as may from time to time be reasonably\nrequested by the Trust, which shall include without limitation: (a) maintaining\noffice facilities (which may be in the office of Domini or an affiliate) and\nfurnishing clerical services necessary for maintaining the organization of the\nTrust and for performing the oversight, administrative and management functions\nherein set forth; (b) arranging, if desired by the Trust, for directors,\nofficers or employees of the Sponsor to serve as Trustees, officers or agents of\nthe Trust if duly elected or appointed to such positions and subject to their\nindividual consent and to any limitations imposed by law; (c) supervising the\noverall administration of the Trust, including the updating of corporate\norganizational documents, and the negotiation of contracts and fees with and the\nmonitoring and coordinating of performance and billings of the Trust's transfer\nagent, shareholder servicing agents (if any), custodian, administrator,\nsubadministrator (if any) and other independent contractors or agents; (d)\noverseeing (with advice of the Trust's counsel) the preparation of and, if\napplicable, filing all documents required for compliance by the Trust with\napplicable laws and regulations (including state \"blue sky\" laws and\nregulations), including registration statements on Form N-1A, prospectuses and\nstatements of additional information, or similar forms, as applicable,\nsemi-annual and annual reports to shareholders and proxy statements, and\nreviewing tax returns; (e) preparation of agendas and supporting documents for\nand minutes of meetings of Trustees, committees of Trustees and preparation of\nnotices, proxy statements and minutes of meetings of shareholders; (f) arranging\nfor maintenance of books and records of the Trust; (g) maintaining telephone\ncoverage to respond to shareholder inquiries regarding matters to which this\nAgreement pertains to which the transfer agent is unable to respond; (h)\nproviding"
+   },
+   {
+    "page": 2,
+    "text": "reports and assistance regarding each series' compliance with securities and tax\nlaws and each series' investment objectives; (i) arranging for dissemination of\nyield and other performance information to newspapers and tracking services; (j)\narranging for and preparing annual renewals for fidelity bond and errors and\nomissions insurance coverage; (k) developing a budget for the Trust,\nestablishing the rate of expense accruals and arranging for the payment of all\nfixed and management expenses; and (l) answering questions from the general\npublic, the media and investors in the Trust regarding (i) the securities\nholdings of the Trust; (ii) any limits in which the Trust invests; (iii) the\nsocial investment philosophy of the Trust; and (iv) the proxy voting philosophy\nand shareholder activism philosophy of the Trust. Notwithstanding the foregoing,\nthe Sponsor shall not be deemed to have assumed, pursuant to this Agreement, any\nduties with respect to, and shall not be responsible for, the management of the\nTrust's assets or the rendering of investment advice and supervision with\nrespect thereto or the distribution of shares of any series, nor shall the\nSponsor be deemed to have assumed or have any responsibility with respect to\nfunctions specifically assumed by any transfer agent, custodian, fund accounting\npricing agent or shareholder servicing agent of the Trust.\n2. Allocation of Charges and Expenses. Domini shall pay the entire\nsalaries and wages of all of the Trust's Trustees, officers and agents who\ndevote part or all of their time to the affairs of Domini or its affiliates, and\nthe wages and salaries of such persons shall not be deemed to be expenses\nincurred by the Trust for purposes of this Section 2. The Trust shall pay all of\nits operating expenses, including but not limited to fees due the Sponsor under\nthis Agreement, compensation of Trustees not affiliated with the Sponsor,\ngovernmental fees, including but not limited to Securities and Exchange\nCommission fees and state \"blue sky\" fees; interest charges; taxes and related\ncharges; membership dues of the Trust in the Investment Company Institute and\nother professional or industry associations; fees and expenses of the Trust's\nindependent auditors and accountants, of legal counsel and any transfer agent,\ndistributor, shareholder servicing agent, recordkeeper, registrar or dividend\ndisbursing agent of the Trust; expenses of distributing, issuing and redeeming\nshares and servicing shareholder accounts; expenses of preparing, printing and\nmailing prospectuses and statements of additional information, reports, notices,\nproxy statements and reports to shareholders and governmental officers and\ncommissions; expenses connected with the execution, recording and settlement of\nportfolio security transactions; insurance premiums; fees and expenses of the\nTrust's custodian for all services to the Trust, including safekeeping of funds\nand securities and maintaining required books and accounts; expenses of\ncalculating the net asset value of shares of the Trust; expenses of shareholder\nmeetings; and expenses relating to the issuance, registration and qualification\nof shares of any series of the Trust.\n3. Compensation of the Sponsor. For the services to be rendered and\nfacilities to be provided by the Sponsor hereunder, the Trust shall pay Domini a\nfee accrued daily and payable monthly at an annual rate equal to 0.50% of the\nTrust's average daily net assets for the Trust's then current fiscal year. If\nDomini serves as the Sponsor for less than the whole of any period specified in\nthis Section 3, the compensation to Domini, as Sponsor, shall be prorated. For\npurposes of computing the fees payable to the Sponsor hereunder, the value of\nthe Trust's net assets shall be computed in the manner specified in the Trust's\nthen-current prospectus and statement of additional information.\n2"
+   },
+   {
+    "page": 3,
+    "text": "4. Limitation of Liability of the Sponsor. The Sponsor shall not be\nliable for any error of judgment or mistake of law or for any act or omission in\nthe oversight, administration or management of the Trust or the performance of\nits duties hereunder, except for willful misfeasance, bad faith or gross\nnegligence in the performance of its duties, or by reason of the reckless\ndisregard of its obligations and duties hereunder. As used in this Section 4,\nthe term \"Sponsor\" shall include Domini and/or any of its affiliates and the\ndirectors, officers and employees of Domini and/or any of its affiliates.\n5. Activities of the Sponsor. The services of the Sponsor to the Trust\nare not to be deemed to be exclusive, Domini being free to render oversight,\nadministrative and/or other services to other parties. It is understood that\nTrustees, officers and shareholders of the Trust are or may become interested in\nthe Sponsor and/or any of its affiliates as directors, officers, employees or\notherwise and that directors, officers and employees of the Sponsor and/or any\nof its affiliates are or may become similarly interested in the Trust and that\nthe Sponsor and/or any of its affiliates may be or become interested in the\nTrust as a shareholder or otherwise.\n6. Duration, Termination and Amendments of this Agreement. This\nAgreement shall become effective as of the day and year first above written and\nshall govern the relations between the parties hereto thereafter, unless\nterminated as set forth in this Section 6.\nThis Agreement may not be altered or amended, except by an instrument\nin writing and executed by both parties. This Agreement may be terminated at any\ntime, without the payment of any penalty, with respect to any series or the\nTrust, by the Board of Trustees of the Trust, or by the Sponsor, in each case on\nnot less than 60 days' written notice to the other party.\n7. Subcontracting by Domini. Domini may subcontract for the performance\nof some or all of Domini's obligations hereunder with any one or more persons;\nprovided, however, that Domini shall not enter into any such subcontract unless\nthe Trustees of the Trust shall have found the subcontracting party to be\nqualified to perform the obligations sought to be subcontracted; and provided,\nfurther, that, unless the Trust otherwise expressly agrees in writing, Domini\nshall be as fully responsible to the Trust for the acts and omissions of any\nsubcontractor as it would be for its own acts or omissions.\n8. Severability. If any provision of this Agreement shall become or\nshall be found to be invalid by a court decision, statute, rule or otherwise,\nthe remainder of this Agreement shall not be affected thereby.\n9. Notice. Any notices under this Agreement shall be in writing\naddressed and delivered personally, by telecopy or mailed postage-paid to the\nother party at such address as such other party may designate in accordance with\nthis Section 9 for the receipt of such notice. Until further notice to the other\nparty, it is agreed that the address of the Trust shall be 536 Broadway, 7th\nFloor, New York, New York 10012, and the address of Domini shall be 536\nBroadway, 7th Floor, New York, New York 10012.\n3"
+   },
+   {
+    "page": 4,
+    "text": "10. Miscellaneous. Each party agrees to perform such further actions\nand execute such further documents as are necessary to effectuate the purposes\nhereof. This Agreement shall be construed and enforced and interpreted in\naccordance with and governed by the laws of the Commonwealth of Massachusetts\nwithout reference to principles of conflicts of law. The captions in this\nAgreement are included for convenience only and in no way define or delimit any\nof the provisions hereof or otherwise affect their construction or effect. This\nAgreement may be executed in any number of counterparts, each of which shall be\ndeemed to be an original, but such counterparts shall, together, constitute only\none instrument.\nIN WITNESS WHEREOF, the parties hereto have caused this Agreement to be\nexecuted and delivered in their names and on their behalf by the undersigned,\nthereunto duly authorized, all as of the day and year first above written. The\nundersigned Trustee of the Trust has executed this Agreement not individually\nbut as a Trustee under the Trust's Declaration of Trust, dated October 6, 2004,\nas amended, and the obligations of this Agreement are not binding upon any of\nthe Trustees or shareholders of the Trust individually but bind only the Trust\nestate.\nDOMINI ADVISOR TRUST\nBy: /s/ Amy L. Domini\n--------------------------------Amy L. Domini\nTrustee\n\nDOMINI SOCIAL INVESTMENTS LLC\nBy: /s/ Amy L. Domini\n--------------------------------Amy L. Domini\nChief Executive Officer\n\n4"
+   }
+  ],
+  "audit": {
+   "accepted": {
+    "document_name": "SPONSORSHIP AGREEMENT",
+    "parties": [
+     "Domini Advisor Trust",
+     "Domini Social Investments LLC"
+    ],
+    "agreement_date": "2005-02-04",
+    "governing_law": "Massachusetts",
+    "renewal_notice_period": null
+   },
+   "fields": {
+    "document_name": {
+     "status": "verified",
+     "value": "SPONSORSHIP AGREEMENT",
+     "candidate": "SPONSORSHIP AGREEMENT",
+     "evidence": {
+      "page": 1,
+      "quote": "SPONSORSHIP AGREEMENT"
+     },
+     "reason": null
+    },
+    "parties": {
+     "status": "verified",
+     "value": [
+      "Domini Advisor Trust",
+      "Domini Social Investments LLC"
+     ],
+     "candidate": [
+      "Domini Advisor Trust",
+      "Domini Social Investments LLC"
+     ],
+     "evidence": {
+      "page": 1,
+      "quote": "by and between Domini Advisor Trust, a Massachusetts business trust (the \"Trust\"), and Domini Social Investments LLC"
+     },
+     "reason": null
+    },
+    "agreement_date": {
+     "status": "verified",
+     "value": "2005-02-04",
+     "candidate": "2005-02-04",
+     "evidence": {
+      "page": 1,
+      "quote": "dated as of February 4, 2005"
+     },
+     "reason": null
+    },
+    "governing_law": {
+     "status": "verified",
+     "value": "Massachusetts",
+     "candidate": "Massachusetts",
+     "evidence": {
+      "page": 4,
+      "quote": "governed by the laws of the Commonwealth of Massachusetts"
+     },
+     "reason": null
+    },
+    "renewal_notice_period": {
+     "status": "missing",
+     "value": null,
+     "candidate": null,
+     "evidence": null,
+     "reason": "explicit_null"
+    }
+   },
+   "unexpected_fields": []
+  },
+  "withheld": {}
+ },
+ {
+  "label": "Logan's Roadhouse",
+  "note": "Sponsorship agreement, 1998. The withheld date is right, but the checker did not recognise the wording “24th day of February, 1998”.",
+  "source_id": "logansroadhouseinc03271998ex1017sponsorshipagreement",
+  "origin": "Qwen2.5 1.5B and notice rules",
+  "pages": [
+   {
+    "page": 1,
+    "text": "1\nExhibit 10.17\nSPONSORSHIP AGREEMENT\nTHIS SPONSORSHIP AGREEMENT (the \"Agreement\") is made and entered into\nthis the 24th day of February, 1998, by and between Southern Racing Promotions,\nInc., (\"SRP\") a Tennessee corporation, and Logan's Roadhouse, Inc., a Tennessee\ncorporation (\"Logan's\"), with its principal place of business in Nashville,\nTennessee.\nWHEREAS, SRP is engaged in the business of operating an automobile\nracing team;\nWHEREAS, SRP is securing sponsorship funds to offset the direct costs\nof campaigning a NASCAR Late Model Stock Car (\"LMSC\") Racing Team (the \"Team\")\nin the 1998 racing season at Nashville Motor Speedway (\"NMS\");\nWHEREAS, Logan's desires to become the primary sponsor of the Team to\npromote its restaurant concept in Middle Tennessee and the southeastern United\nStates; and\nWHEREAS, the parties desire to set forth in this agreement their\nrespective rights and obligations;\nNOW, THEREFORE, in consideration of the promises and Agreements set\nforth herein, the parties hereto agree as follows:\n1. PRIMARY SPONSOR. For the 1998 racing season, Logan's shall be the\nprimary sponsor of the Team, which fields a LMSC racing vehicle (the \"Race Car\")\ndriven by Brad Baker. During the term of this Agreement, SRP will not represent\nany other product or company or accept as a primary, secondary, associate or\ncontingent decal sponsor any other product reasonably deemed by Logan's to be\ncompetitive with Logan's.\n2. TERM. The term of this Agreement shall commence on the date hereof\nand, unless terminated as provided herein, shall continue through November 30,\n1998.\n3. SERVICES TO BE PROVIDED BY SRP. SRP shall perform the following\nservices for Logan's in connection with race programs:\n(A) THE DRIVER. Except as specifically provided in this Agreement,\nBrad Baker (\"Baker\") will be the only driver for the Team for the term of this\nAgreement. If Baker is unavailable to perform as driver as a result of injury,\nillness or any other disability, or cause beyond his control, SRP shall provide\nan alternate driver subject to the approval of Logan's (\"Alternate Driver\"),\nwhich approval shall not be unreasonably withheld. Baker and any Alternate\nDriver appointed by SRP and approved by Logan's pursuant to this Agreement are\nherein collectively\n\n1\n2\n\nreferred to as the \"Driver.\" The Driver shall not drive for any other sponsor\nwhich competes with Logan's. The Driver shall not drive any other race vehicle\nfor any other sponsor than Logan's without prior written notice from SRP to\nLogan's.\n(B) ADVERTISING, ENDORSEMENTS, ETC. Unless otherwise provided\nin this Agreement, Logan's shall have the right at no additional expense to use\nthe name, likeness and voice of Baker for endorsements, advertising and\npromotions in all forms of media.\n(C) PUBLIC IMAGE. SRP shall be primarily responsible for\ndeveloping and maintaining a positive public image for the Driver and the Team.\nTo facilitate this aim and in recognition of Logan's sensitivity to any adverse\npublicity with respect to the Driver and the Racing Team, SRP shall be\nresponsible for the public image of the Driver and the Racing Team at all times,\nincluding but not limited to any statement by the Driver or the Team in\nconnection with press conferences, media contact and any contact of the Driver\nor Team with the general public, whether at a race or otherwise.\n(D) CAR DESIGN. Consistent with NASCAR rules and regulations\nand the terms of Articles 4 and 5 of this Agreement, SRP will develop a graphic\ndesign for the Race Car (the \"Graphic Design\"). SRP will purchase decals for the\nRace Car based upon the Graphic Design and shall be responsible for painting the\nRace Car in conformity with the Graphic Design.\n(E) UNIFORMS. SRP will provide race day uniforms for up to a\nmaximum of 12 personnel and a driver suit for the Driver. Consistent with the\nNASCAR rules and regulations, and excluding any patches required by NASCAR,\nLogan's shall have the exclusive right to promote its Logan's logo on uniforms\nand Driver's suit on the areas depicted on Exhibit A to this Agreement. Logan's\nalso shall have the exclusive right to promote its Logan's trademark on the side\nof the helmet, as shown on Exhibit B to this Agreement. Uniforms and Driver's\nsuit may display one patch each for up to two secondary or associate sponsors,\nprovided such secondary or associate sponsors have been approved in advance by\nLogan's, such patches to be located as mutually agreed upon by Logan's and SRP.\nThe Driver shall not appear in a race uniform or driving suit other than the"
+   },
+   {
+    "page": 2,
+    "text": "Logan's uniform/suit in connection with or portraying involvement in NASCAR LMSC\nracing, whether or not used in product advertising or promotion.\n(F) CREDENTIALS. At the request of Logan's and consistent with\nNASCAR and race track rules, regulations and procedures, SRP will use best\nefforts to secure credentials for the pre-race admissions of a maximum of four\ndesignees of Logan's to pit row and/or the garage area of each regularly\nscheduled or special LMSC event in which the Race Car competes.\n(G) SHOW CAR. SRP will build and provide to Logan's a 1997\nFord Thunderbird automobile (\"Show Car\") that will have an appearance identical\nto\n\n2\n3\nthat of the race car, to include full roll cage, race interior, paint, graphics\nand under-hood race look. Logan's will provide equipment and driver to transport\nthe Show Car to destinations and according to schedules as determined by\nLogan's. At the expiration of this contract, Logan's will return the Show Car to\nSRP in substantially the same condition as when received by Logan's, normal wear\nand tear excepted.\n(H) TRANSPORTER. SRP is attempting to purchase or lease a 53 foot\nsemi-trailer to be pulled by a Peterbilt class eight tractor which will function\nas the Race Car transporter (the \"Transporter\"). In the event SRP is successful\nin procuring the Transporter, it will be lettered and pictured with Logan's\nracing graphics by SRP up to a maximum cost allowance of Two Thousand Five\nHundred and No/100's ($2,500.00), with Logan's retaining the right to apply more\nextensive graphics at its own expense if Logan's so chooses. Any associate\nsponsor graphics appearing on the Transporter will be displayed in a subservient\nmanner to clearly reflect Logan's as the primary sponsor of the Team.\n(I) AUTHORITY OF SRP. SRP hereby warrants that it has the authority\nto grant all rights to Baker under this Article 3.\n4. ASSOCIATE AND SECONDARY SPONSORSHIPS. SRP shall have the right to\nobtain secondary and associate sponsors for the Race Car and Team, subject to\nthe approval of Logan's, which approval shall not be unreasonably withheld. SRP\nmay not obtain any associate or secondary sponsors whose products or concepts\ncompete with Logan's. Any associate and/or secondary sponsor may promote its\nrole as a sponsor by signage, logos or trademarks on the Race Car, provided that\nsuch associate and/or secondary sponsors signage, logos or trademarks used on\nthe Race Car, when viewed collectively, shall not cover any area greater than\n25% of that of Logan's signage, logos or trademarks, nor conflict with the\ngraphic design, or in other locations or on clothing as may be permitted by the\nterms of the Agreement. Logan's shall have the exclusive use of the hood, the\nrear quarter panel area above the tire and the bottom of the deck lid (rear\nfacing panel, TV panel) of the Race Car, as shown on Exhibit C to this\nAgreement. All other areas permitted by NASCAR for sponsor signage, logos or\ntrademarks and the \"spoiler space\" are reserved for NASCAR, SRP and the\nassociate and secondary sponsors. All associate and secondary sponsors' graphic\nlayouts for the Race Car are subject to Logan's approval, which shall not be\nunreasonably withheld. Furthermore, SRP shall not permit any associate or\nsecondary sponsor to suggest in any manner that its sponsorship role is as great\nas that of Logan's.\n5. CONTINGENT SPONSORS. SRP intends to participate in NASCAR and NMS\ndecal sponsor programs such as a series sponsor, and race related products such\nas tires and fuel. Logan's acknowledges that NASCAR or NMS require the placing\nof certain decals on the Race Car as a prerequisite for competing in a racing\nevent. SRP acknowledges that such required decals shall be placed forward of the\n\n3\n4\ndoor panel, or as otherwise required by NASCAR rules and regulations, in a way\nnot to detract from Logan's signage.\n6. COMPENSATION. In consideration of the services provided, SRP shall\nbe entitled to a base fee of Eighty Thousand Dollars and No/100's (580,000.00)\npayable as follows:\n(i) $40,000.00 payable upon execution of this contract; and\n(ii) the balance of $40,000.00 payable in eight equal monthly\ninstallments of $5,000 each, due the first day of March, April, May, June, July,\nAugust, September and October, 1998.\n7. TRADEMARKS. It is expressly understood that SRP may use the Logan's\ntrademarks, logos or other symbols only as directed or approved by Logan's and\nthat Logan's may use the trademarks, logos, symbols, name, likeness, voice or\nsignature of the Driver, the Team or any secondary or associate sponsor only as\ndirected or approved by the Driver, or secondary sponsors, as appropriate. SRP\nmay license and use the Logan's name and Trademark in promotions directly\nrelated to the Race Car or the Team, such as souvenir items, hats, shirts, etc.\nUpon termination of this Agreement, SRP and any associate or secondary sponsors\nshall immediately cease all use of all Logan's trademarks, trade names, service\nmarks, logos, symbols or other designations, and Logan's shall immediately cease\nall use of trademarks, trade names, service marks, logos, symbols or other"
+   },
+   {
+    "page": 3,
+    "text": "designation of SRP or any associate or secondary sponsors, as well as any and\nall use of name, likeness, voice or signature of the Driver.\n8. CONFIDENTIALITY. Both parties shall exercise due care to protect the\nconfidentiality of any information exchanged between them as a result of this\nAgreement, including information exchanged during the negotiation of this\nAgreement, and shall not use such information to the disadvantage of the other\nparty. However, nothing contained herein will prevent either party from fully\nutilizing information already known to such party or information which is or\nbecomes generally available to the public through no fault of such party that\nhas the right to disperse such information without breaching any obligation to\none of the parties to this Agreement. The parties each specifically agree not to\nshare confidential information received from the other party with any agent,\nincluding their respective advertising agencies, unless the party wishing to\nshare such information with this agent receives written approval from the other\nparty.\n9. POWER AND AUTHORITY. Logan's and SRP warrant they have full power\nand authority to enter into and perform this Agreement, and the transactions\ncontemplated hereby have been duly and validly authorized by all necessary\ncorporate action, and each has the ability to provide the services called for\nhereunder. Upon the execution and delivery of this agreement, it will be a valid\nand binding obligation of Logan's and SRP in accordance with its terms. Logan's\nand\n\n4\n5\nSRP further warrant they have not made, nor will make, any Agreement or\ncommitment which would prevent or interfere in any way with the full performance\nof the obligations hereunder or the full enjoyment of the other party hereunder.\n10. SPECIAL RIGHT OF TERMINATION. Either party shall have the right to\nterminate this Agreement, subject to the following terms and conditions:\n(a) Either party (\"the Terminating Party\") may terminate this\nAgreement upon prior written notice to the other party (the \"Defaulting Party\")\nupon the occurrence of any of the following conditions:\n(i) In the event that such party materially breaches this\nAgreement or materially defaults in the performance of any obligation hereunder\nand fails to cure said breach within 30 days of written notice to the Defaulting\nParty by the Terminating Party;\n(ii) Immediately in the event that the Defaulting Party\n(including, for SRP, the Driver) commits any crime involving moral turpitude or\notherwise commits any act or is involved in any situation bringing itself, the\nTerminating Party or the products of the Terminating Party into public hatred or\ncontempt, or engages in conduct that shocks or insults the community or brings\nthe Terminating Party, or its products into public disrespect, scandal or\nridicule; or\n(iii) In the event the LMSC series at NMS is canceled.\n(b) In the event Logan's terminates this Agreement pursuant to\nthis Article 10, Logan's shall be entitled to a pro rata refund of amounts\nprepaid for the current calendar year, with no further obligations under this\nAgreement.\n11. FORCE MAJEURE. Neither party hereto will be considered in default\nof this Agreement or be liable for damages therefor, for any failure of\nperformance hereunder occasioned by an Act of God, force of nature, physical\ncasualty, accident, war or warlike activity, insurrection or civil disorder or\nother cause beyond its reasonable control, provided the party so affected gives\nprompt notice to the other.\n12. RELEASE. Except as may be otherwise provided in this Agreement,\nincluding amounts due SRP from Logan's under Article 6 of this Agreement,\nneither SRP nor its employees or agents shall make any claims against Logan's\nwith respect to any remuneration in the nature of salary or otherwise for any\ncost, damage, loss or expense incurred for any reason, including, but not\nlimited to, damage, injury or death which may be suffered by SRP or its\nemployees or agents, third parties, or any property of SRP or property of its\nagents or employees, or property of any third parties. SRP shall obtain from the\nDriver and from each of its employees who is a member of the Team a release in\nfavor of Logan's from all liability with respect to any of the above.\n\n5\n6\n\n13. INSURANCE. SRP shall provide at its expense, and maintain\nthroughout the term of this Agreement, comprehensive general liability insurance\nin the amount of Five Million Dollars and No/100's ($5,000,000.00) per\noccurrence with respect to any liability relating to the activities of SRP in\nthe performance of this Agreement SRP shall supply Logan's with a copy of the\nCertificate of Insurance naming Logan's as an additional insured. Such policies\nshall provide for at least fifteen (15) days' written notice to Logan's of the\ncancellation or substantial modification thereof. Such insurance will be\nsupplemental coverage in excess of the Five Million Dollars ($5,000,000.00)"
+   },
+   {
+    "page": 4,
+    "text": "primary coverage provided to SRP and Logan's by the comprehensive liability\npolicy of NMS.\n14. NOTICES. All notices required or permitted hereunder shall be in\nwriting and shall be deemed to be properly given: (a) when personally delivered\nto the party entitled to receive the notice; (b) upon receipt of facsimile\nmessage confirmed by first class mail, postage prepaid; (c) upon receipt of\npackage delivered by overnight courier; or (d) when sent by certified or\nregistered mail, postage prepaid properly addressed.\n15. WAIVERS. A waiver of any provision of this Agreement shall be\nenforceable only if the waiver is in writing signed by the party against whom\nthe waiver is sought to be enforced. A failure by a party at any time to\nexercise any rights hereunder shall not constitute a waiver of such rights at\nanother time.\n16. NATURE OF RELATIONSHIP. The parties expressly acknowledge and\nagree that SRP is acting as an independent contractor and not as a employee of,\nor partner or joint venturer with, Logan's. Each party is responsible for all\ntaxes relating to its operation, including payroll taxes for its employees.\n17. AMENDMENTS AND ASSIGNMENTS. This Agreement may not be modified or\nassigned except in writing signed by SRP and Logan's.\n18. GOVERNING LAW. This Agreement shall be constructed under and\ngoverned by the laws of the State of Tennessee.\n19. SEVERABILITY. In the event that any provision of this Agreement is\nfor any reason found and declared to be invalid, illegal or unenforceable, then\nsuch provision shall be deemed amended only to the extent necessary to eliminate\nsuch invalidity, illegality or unenforceability. In any such event, the validity\nof the remaining portions or provisions of this Agreement shall not be affected.\n20. BENEFITS. This Agreement shall inure to the benefit of and be\nbinding upon the parties and their respective heirs, executors, administrators,\nsuccessors and permitted assigns.\n21. CAPTIONS. Sections, titles or captions contained in this Agreement\nare inserted as a matter of convenience and for reference and in no way define,\nlimit,\n\n6\n7\nextend or describe the scope of this Agreement or the intent of any provision\nthereof.\n22. COUNTERPARTS. This Agreement may be executed in multiple\ncounterparts, each of which shall be deemed an original, but all of which taken\ntogether shall constitute but one in the same instrument.\n23. ENTIRE AGREEMENT. This Agreement contains the entire understanding\nbetween the parties with respect to the subject matter hereof and supersedes all\nprior written or oral agreements between them with respect to the subject to the\nsubject matter hereof.\nIN WITNESS WHEREOF, the parties have executed this Agreement.\nLogan's Roadhouse, Inc.\nBy:\n\n/s/ Edwin W. Moats, Jr.\n-------------------------------\n\nName:\n\nEdwin W. Moats, Jr.\n-------------------------------\n\nTitle:\n\nPresident and CEO\n-------------------------------\n\nSouthern Racing Promotions, Inc.\n\n7\n\nBy:\n\n/s/ Gary T. Baker\n-------------------------------\n\nName:\n\nGary T. Baker\n-------------------------------\n\nTitle:\n\nPresident\n-------------------------------"
+   }
+  ],
+  "audit": {
+   "accepted": {
+    "document_name": "SPONSORSHIP AGREEMENT",
+    "parties": [
+     "Southern Racing Promotions, Inc.",
+     "Logan's Roadhouse, Inc."
+    ],
+    "agreement_date": null,
+    "governing_law": "State of Tennessee",
+    "renewal_notice_period": null
+   },
+   "fields": {
+    "document_name": {
+     "status": "verified",
+     "value": "SPONSORSHIP AGREEMENT",
+     "candidate": "SPONSORSHIP AGREEMENT",
+     "evidence": {
+      "page": 1,
+      "quote": "SPONSORSHIP AGREEMENT"
+     },
+     "reason": null
+    },
+    "parties": {
+     "status": "verified",
+     "value": [
+      "Southern Racing Promotions, Inc.",
+      "Logan's Roadhouse, Inc."
+     ],
+     "candidate": [
+      "Southern Racing Promotions, Inc.",
+      "Logan's Roadhouse, Inc."
+     ],
+     "evidence": {
+      "page": 1,
+      "quote": "by and between Southern Racing Promotions, Inc., (\"SRP\") a Tennessee corporation, and Logan's Roadhouse, Inc."
+     },
+     "reason": null
+    },
+    "agreement_date": {
+     "status": "unsupported",
+     "value": null,
+     "candidate": "1998-02-24",
+     "evidence": null,
+     "reason": "no_supported_page_witness"
+    },
+    "governing_law": {
+     "status": "verified",
+     "value": "State of Tennessee",
+     "candidate": "State of Tennessee",
+     "evidence": {
+      "page": 4,
+      "quote": "governed by the laws of the State of Tennessee"
+     },
+     "reason": null
+    },
+    "renewal_notice_period": {
+     "status": "missing",
+     "value": null,
+     "candidate": null,
+     "evidence": null,
+     "reason": "explicit_null"
+    }
+   },
+   "unexpected_fields": []
+  },
+  "withheld": {}
+ },
+ {
+  "label": "Federated Investment Management",
+  "note": "Services agreement, 2004. The withheld date is right, but the checker did not recognise the wording “dated and effective as of”.",
+  "source_id": "federatedgovernmentincomesecuritiesinc04282020ex99servagreeservicesagreement",
+  "origin": "Qwen2.5 1.5B and notice rules",
+  "pages": [
+   {
+    "page": 1,
+    "text": "Exhibit 28 (h) (1) (a) under Form N‐1A\nExhibit 99 under item 601/REG. S‐K\nSERVICES AGREEMENT\nTHIS AGREEMENT, dated and effective as of January 1, 2004 (this “Agreement”) between FEDERATED INVESTMENT\nMANAGEMENT COMPANY, a Delaware statutory trust (the “Adviser”), and FEDERATED ADVISORY SERVICES\nCOMPANY, a Delaware statutory trust (“FASC”),\nWITNESSETH:\nWHEREAS, the Adviser serves pursuant to advisory or subadvisory agreements (“Advisory Agreements”) as investment\nadvisor or subadvisor to investment companies registered under the Investment Company Act of 1940 (the “1940 Act”) and/or\nseparate accounts not required to be so registered (collectively, “Accounts”); and\nWHEREAS, the Adviser desires to engage FASC to provide certain services to Adviser in connection with the services to be\nprovided by the Adviser under the Advisory Agreements;\nNOW, THEREFORE, the parties hereto, intending to be legally bound, agree as follows:\n1. Services. FASC agrees to provide to the Adviser the services indicated in Exhibit A to this Agreement (the “Services”).\n2. Fees. For its Services under this Agreement, Adviser agrees to pay FASC the Services Fees calculated and payable in\naccordance with Exhibit B to this Agreement.\n3. Records. FASC shall create and maintain all necessary books and records in accordance with all applicable laws, rules and\nregulations, including but not limited to records required by Section 31(a) of the 1940 Act and the rules thereunder, as the same may\nbe amended from time to time, pertaining to the Services performed by it and not otherwise created and maintained by another party.\nWhere applicable, such records shall be maintained by FASC for the periods and in the places required by Rule 31a-2 under the 1940\nAct. The books and records pertaining to any Account which are in the possession of FAS shall be the property of such Account. The\nAccount, or its owners or authorized representatives, shall have access to such books and records at all times during FASC's normal\nbusiness hours. Upon reasonable request, copies of any such books and records shall be provided promptly by FASC to the Account\nor the Account's owners or authorized representatives.\n4. Limitation of Liability and Indemnification.\n(a) FASC shall not be responsible for any error of judgment or mistake of law or for any loss suffered by the Advisor or any\nAccount in connection with the matters to which this Agreement relates, except a loss resulting from willful malfeasance, bad faith or\ngross negligence on its part in the performance of its duties or from reckless disregard by it of its obligations and duties under this\nAgreement.\n(b) The Adviser shall indemnify FASC and shall hold FASC harmless from and against any liability to any Account or to any\nother person which may incurred by or asserted against FASC for any action taken or omitted by it in performing the Services in\naccordance with the above standards, and any expenses (including the reasonable fees and expenses of its counsel) which may be\nincurred by FASC in investigating or defending itself against the assertion of any such liability. FASC shall give prompt notice to the\nAdviser of the assertion of any claim or liability which is reasonably likely to result in a claim for indemnification under this Section;\nprovided that the failure to give such notice, or any delay in giving such notice, shall not lessen the obligation of the Adviser to\nindemnify FASC except to the extent it results in actual prejudice. The Adviser shall have the option, by notice to FASC, to assume\nthe defense of any claim which may be the subject of indemnification hereunder. In the event such notice is given, the Adviser shall\nassume the defense of the claim, and FASC shall cooperate with the Adviser in such defense, subject to the obligation of the Adviser\nto reimburse FASC for the expenses resulting therefrom. In the event Adviser gives notice that it will assume the defense of any\nclaim, the Adviser shall not be obligated to indemnify FASC for any further legal or other expenses incurred in investigating or\ndefending such claim, except those incurred at the request of the Adviser or its counsel. FASC shall in no event compromise or settle\nany claim for which it may seek indemnification hereunder, except with the prior written consent of the Adviser or unless the Adviser\nfails, within 30 days after notice of the terms of such settlement, to notify FASC that it has assumed the defense of such claim and\nwill indemnify FASC for any liability resulting therefrom.\n(c) The Adviser and FASC are each hereby expressly put on notice of the limitation of liability set forth in the Declaration of\nTrust of the other party. Each party agrees that the obligations of the other party pursuant to this Agreement shall be limited solely to\nsuch party and its assets, and neither party shall seek satisfaction of any such obligation from the shareholders, trustees, officers,\nemployees or agents of the other party, or any of them.\n5. Duration and Termination.\n(a) Subject to the remaining provisions of this Section, the term of this Agreement shall begin on the effective date first above\nwritten and shall continue until terminated by mutual agreement of the parties hereto or by either party on not less than 60 days’\nwritten notice to the other party hereto."
+   },
+   {
+    "page": 2,
+    "text": "(b) Notwithstanding the foregoing, to the extent that the Services to be provided with respect to any Account which is\nregistered as an investment company under the 1940 Act (herein referred to as a “registered investment company”) are services\nreferred to in the definition of “investment advisor” under Section 202(a)(11) of the Investment Company Act of 1940 (herein\nreferred to as “investment advisory services”), then with respect to such Account, this Agreement:\n(i) shall not commence until the effective date of its approval by the board of directors or trustees (“Board”) of such\nAccount;\n(ii) shall continue from year to year thereafter, subject to the provisions for termination and all other terms and\nconditions hereof, only if such continuation shall be specifically approved at least annually by a majority of the Board,\nincluding a majority of the members of the Board who are not parties to this Agreement or interested persons of any such\nparty (other than as members of the Board) cast in person at a meeting called for that purpose;\n(iii) may be terminated at any time without the payment of any penalty by the Board or by a vote of a majority of the\noutstanding voting securities (as defined in Section 2(a)(42) of the 1940 Act) of the Account on 60 days’ written notice to the\nAdviser;\n(iv) shall automatically terminate in the event of (A) its assignment (as defined in the 1940 Act) or (B) termination of\nthe Advisory Agreement for any reason whatsoever.\n6. Amendment. This Agreement may be amended at any time by mutual written agreement of the parties hereto; provided,\nhowever, that no Amendment to this Agreement shall be effective with respect to any investment advisory services to be provided to\nany Account which is registered investment company unless, to the extent required by Section 15(a)(2) of the 1940 Act, such\namendment has been approved both by the vote of a majority of the Board of the Account, including a majority of the members of the\nBoard who are not parties to this Agreement or interested persons of any such party (other than as members of the Board), cast in\nperson at a meeting called for that purpose and, where required by Section 15(a)(2) of the 1940 Act, on behalf of the Account by a\nmajority of the outstanding voting securities of such Account as defined in Section 2(a)(42) of the 1940 Act.\n7. Governing Law. This Agreement shall be governed by and construed in accordance with the laws of the Commonwealth\nof Pennsylvania.\n8. Section Headings; Counterparts. The underlined Section headings in this Agreement are for convenience of reference only\nand shall not affect its construction or interpretation. This Agreement may be executed in one or more counterparts, each of which\nwill be deemed to be an original copy of this Agreement and all of which, when taken together, will be deemed to constitute one and\nthe same agreement.\nIN WITNESS WHEREOF, the parties hereto, through their duly authorized officers, have executed this Agreement as of the\neffective date first above written.\nFEDERATED INVESTMENT MANAGEMENT COMPANY FEDERATED ADVISORY SERVICES COMPANY\n\nBy: /s/ G. Andrew Bonnewell\nName: G. Andrew Bonnewell\nTitle: Vice President\n\nBy: /s/ Keith M. Schappert\nName: Keith M. Schappert\nTitle: President"
+   },
+   {
+    "page": 3,
+    "text": "EXHIBIT A\nDESCRIPTION OF SERVICES\nThe following are the categories of Services to be provided by FASC to the Adviser pursuant to the Agreement:\nPerformance attribution. Performance attribution enables portfolio managers and senior management to identify the specific\ndrivers behind each portfolio’s performance. Performance attribution analysts are responsible for data integrity, creation of\nattribution reports and maintenance of attribution models.\nAdministration and Risk Management. Employees of Federated Advisory Services Company provide support to portfolio\nmanagers and other employees of affiliated advisers. Such services may include development of risk management programs,\nproduction of portfolio and compliance reports for clients and/or fund Boards, completion of required broker and custody\ndocumentation, development and documentation of operational procedures, coordination of proxy voting activities, on-site\nsupport of hardware and software, etc.\nCategories 1 and 2 above shall not be treated as “investment advisory services” for purposes of Section 5(b) of the\nAgreement."
+   },
+   {
+    "page": 4,
+    "text": "EXHIBIT B\nCALCULATION AND PAYMENT OF SERVICES FEES\nFor each Category of Services referenced in Exhibit A, Adviser shall pay FASC a Services Fee, payable monthly in arrears,\ndetermined according to the following formula:\nServices Fee\n\n=\n\nCost of Services\n\nx\n\nAdviser’s Assets under Management\nTotal Assets Under Management\n\nx (1 + Applicable Margin)\n\nWhere:\n“Cost of Services” is FASC’s total Operating Costs incurred in providing the applicable Category of Services during\nthe month to all investment advisers for which FASC provides that Category of Services.\n“Adviser’s Assets under Management” is the total average assets under management for the month for all Accounts\nor portions thereof for which the Adviser acts as investment adviser or subadvisor and which utilize the Category of Services.\n“Total Assets under Management” is the total average assets under management for the month for all Accounts or\nportions thereof for which all investment advisers (including the Adviser) to which FASC provides that Category of Services\nact as investment adviser or subadviser and which utilize the Category of Services.\n“Applicable Margin” is 0.10.\n“Operating Costs” means all operating expenses and non-operating expenses of FASC for the cost center(s)\nproviding the applicable Category of Services."
+   }
+  ],
+  "audit": {
+   "accepted": {
+    "document_name": "SERVICES AGREEMENT",
+    "parties": [
+     "FEDERATED INVESTMENT MANAGEMENT COMPANY",
+     "FEDERATED ADVISORY SERVICES COMPANY"
+    ],
+    "agreement_date": null,
+    "governing_law": "Commonwealth of Pennsylvania",
+    "renewal_notice_period": null
+   },
+   "fields": {
+    "document_name": {
+     "status": "verified",
+     "value": "SERVICES AGREEMENT",
+     "candidate": "SERVICES AGREEMENT",
+     "evidence": {
+      "page": 1,
+      "quote": "SERVICES AGREEMENT"
+     },
+     "reason": null
+    },
+    "parties": {
+     "status": "verified",
+     "value": [
+      "FEDERATED INVESTMENT MANAGEMENT COMPANY",
+      "FEDERATED ADVISORY SERVICES COMPANY"
+     ],
+     "candidate": [
+      "FEDERATED INVESTMENT MANAGEMENT COMPANY",
+      "FEDERATED ADVISORY SERVICES COMPANY"
+     ],
+     "evidence": {
+      "page": 1,
+      "quote": "between FEDERATED INVESTMENT MANAGEMENT COMPANY, a Delaware statutory trust (the “Adviser”), and FEDERATED ADVISORY SERVICES COMPANY"
+     },
+     "reason": null
+    },
+    "agreement_date": {
+     "status": "unsupported",
+     "value": null,
+     "candidate": "2004-01-01",
+     "evidence": null,
+     "reason": "no_supported_page_witness"
+    },
+    "governing_law": {
+     "status": "verified",
+     "value": "Commonwealth of Pennsylvania",
+     "candidate": "Commonwealth of Pennsylvania",
+     "evidence": {
+      "page": 2,
+      "quote": "governed by and construed in accordance with the laws of the Commonwealth of Pennsylvania"
+     },
+     "reason": null
+    },
+    "renewal_notice_period": {
+     "status": "missing",
+     "value": null,
+     "candidate": null,
+     "evidence": null,
+     "reason": "explicit_null"
+    }
+   },
+   "unexpected_fields": []
+  },
+  "withheld": {}
+ },
+ {
+  "label": "Cardlytics and Bank of America",
+  "note": "Product licence schedule. The model proposed a date that these pages do not support, and it was withheld.",
+  "source_id": "cardlyticsinc20180112s1ex101611002987ex1016maintenanceagreement4",
+  "origin": "Qwen2.5 1.5B and notice rules",
+  "pages": [
+   {
+    "page": 1,
+    "text": "[***] = CONFIDENTIAL TREATMENT REQUESTED\nSCHEDULE A\nProduct License Schedule FORM\nThis Product License Schedule is issued pursuant to the Software License, Customization and Maintenance Agreement (the “Agreement”)\nexecuted by and between Bank of America, N.A. (“Bank of America”) and Cardlytics, (“Supplier”) and incorporates by reference all of the terms and\nconditions of the Agreement.\nTERM FOR ORDERING\nA.\n\nSoftware\n\nThis Schedule constitutes an Order in accordance with the terms of the Agreement.\nB.\n\nPayment Schedule for Source Code delivery as outlined in Section 2.7\n•\n\nBeginning three (3) years after the General Services Agreement Effective Date, the Supplier Software version in place one (1) year\nfollowing the Service reaching 10,000,000 Users $[***]\n\n•\n\nThe latest commercially available version, or earlier versions at Bank of America’s option, of the Supplier Software:\n\n•\nC.\n\n•\n\nBeginning 3 years after the General Services Agreement Effective Date or one (1) year following the Service reaching 10,000,000\nUsers, whichever is later, if Supplier has failed to meet either of the Performance Adjustments as outlined in Schedule B of the\nGeneral Services Agreement for six (6) consecutive months. $[***]\n\n•\n\nBeginning 3 years after the General Services Agreement Effective Date and one (1) year following the National Launch date and\nSupplier has met both of the Performance Adjustments as outlined in Schedule B of the General Services Agreement. Bank of\nAmerica Total Revenue Share minus Supplier Total Revenue share for the preceding twelve (12) months\n\nAt any time if Supplier materially breaches either Agreement $[***]\n\nMaintenance Services\n\nNo-charge Maintenance Services shall be provided from the Delivery Date through the Warranty Period. The first paid (Initial) Maintenance Term\nshall commence upon expiration of the Warranty Period and shall continue for twelve (12) months thereafter. Thereafter, the Maintenance Term shall\nautomatically renew for successive period, 12 months, on the terms and conditions of this Agreement unless Bank of America terminates\nMaintenance Services pursuant to this Agreement. Bank of America may terminate Maintenance Services for convenience at any time in\naccordance with the Section entitled “Termination” of the Agreement. If Bank of America terminates the Maintenance Services, Bank of America\nshall have the right to reinstate the Maintenance Services without paying any reinstatement fee. During the initial Maintenance Term and any\nrenewal term, Maintenance Fees shall be paid in the increments described below under “Payment Terms.”\nProprietary to Bank of America\n\nSource: CARDLYTICS, INC., S-1, 1/12/2018\n\nPage A-2\n\nvTIP2010"
+   },
+   {
+    "page": 2,
+    "text": "PRODUCTS\nLICENSED PROGRAMS:\n\nPROGRAM MATERIALS:\n\nPLATFORM:\n\nThe Software consists of the following:\n\nThe Program Materials include the following:\n\nThe Platform consists of the following:\n\nCardlytics OPS (Offer Placement System) Version\n3.0\n\nInstallation Guides\nOperational Guides\n\nComputer: database servers, application\nservers and web servers\nOperating System: Microsoft.net and SQL 2008\nOther Required Components Client side ad\nserving technology\n\nPAYMENT TERMS\nThe Software License and Maintenance will be provided at no charge.\nProprietary to Bank of America\n\nSource: CARDLYTICS, INC., S-1, 1/12/2018\n\nPage A-3\n\nvTIP2010"
+   },
+   {
+    "page": 3,
+    "text": "[***] = CONFIDENTIAL TREATMENT REQUESTED\nPAYMENT TERMS\n\nDELIVERY/INSTALLATION\nDATES\n\nDelivery Date:\nTBD\nInstallation Date:\nTBD\n\nACCEPTANCE\nPERIOD\n\nMAINTENANCE PERIOD\n\nThe period commencing on the\nNotwithstanding anything set forth\nInstallation Date and continuing for the elsewhere in this Agreement (or below),\nnumber of days specified:\nthe Maintenance Period shall be twentyfour (24) hours per day, seven (7) days\n120 days\nper week, including Bank of America\nholidays.\n\nWARRANTY\nPERIOD\nDURATION\n\n120 days\n\nMETHOD OF DELIVERY AND STATE WHERE SOFTWARE AND DOCUMENTATION ARE RECEIVED\nThe method of delivery and name of the State where Supplier shall deliver and Bank of America shall receive Software and Documentation:\nTBD\nTRAINING\nSupplier shall provide the following training classes pursuant to this Agreement in connection with installation of the first copy of the Software.\nDate:\nINSTALLATION SUPPORT\nIn addition to the installation support provided pursuant to the Section entitled “Ordering, Delivery and Installation,” Supplier shall provide Bank\nof America the following installation services:\nInstallation Support will be handled in a separate agreement\n\nNON-MAINTENANCE SERVICES SUPPORT\nSupport services shall be provided at the Time and Materials rates set forth in the Price List.\nRELATIONSHIP MANAGERS\nThe following shall be the Relationship Managers for the parties:\nBank of America:\nBrian Woodward\nAddress: [***]\nProprietary to Bank of America\n\nSource: CARDLYTICS, INC., S-1, 1/12/2018\n\nCardlytics:\nJason Brooks\n[***]\nPage A-4\n\nvTIP2010"
+   },
+   {
+    "page": 4,
+    "text": "SOURCE CODE INSTALLATION SITE\nBank of America shall maintain its copy of the Source Code on the terms of this Agreement at the following address:\nAddress: TBD\n\nINSTALLATION SITE\nAddress: TBD\n\nINVOICE ADDRESS(ES)\nLicenses:\nN/A\n\nMaintenance:\nN/A\n\nProprietary to Bank of America\n\nSource: CARDLYTICS, INC., S-1, 1/12/2018\n\nPage A-5\n\nvTIP2010"
+   }
+  ],
+  "audit": {
+   "accepted": {
+    "document_name": null,
+    "parties": [
+     "Bank of America",
+     "Cardlytics"
+    ],
+    "agreement_date": null,
+    "governing_law": null,
+    "renewal_notice_period": null
+   },
+   "fields": {
+    "document_name": {
+     "status": "unsupported",
+     "value": null,
+     "candidate": "Product License Schedule",
+     "evidence": null,
+     "reason": "no_supported_page_witness"
+    },
+    "parties": {
+     "status": "verified",
+     "value": [
+      "Bank of America",
+      "Cardlytics"
+     ],
+     "candidate": [
+      "Bank of America",
+      "Cardlytics"
+     ],
+     "evidence": {
+      "page": 1,
+      "quote": "by and between Bank of America, N.A. (“Bank of America”) and Cardlytics"
+     },
+     "reason": null
+    },
+    "agreement_date": {
+     "status": "unsupported",
+     "value": null,
+     "candidate": "2018-01-12",
+     "evidence": null,
+     "reason": "no_supported_page_witness"
+    },
+    "governing_law": {
+     "status": "missing",
+     "value": null,
+     "candidate": null,
+     "evidence": null,
+     "reason": "explicit_null"
+    },
+    "renewal_notice_period": {
+     "status": "missing",
+     "value": null,
+     "candidate": null,
+     "evidence": null,
+     "reason": "explicit_null"
+    }
+   },
+   "unexpected_fields": []
+  },
+  "withheld": {
+   "governing_law": "United States"
+  }
+ }
+]
