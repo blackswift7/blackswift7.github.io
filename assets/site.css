@@ -85,6 +85,9 @@ h2 { letter-spacing: -.01em; }
 /* Home: each project is one coloured panel holding a sheet with its evidence marked. */
 .project { position: relative; display: flex; flex-direction: column; height: 100%; padding: clamp(1.25rem, 3vw, 2.25rem); border-radius: 1rem; background: #0b5563; color: #fff; }
 .project.contracts { background: #185e4b; }
+.project.climate { background: #12293d; }
+[data-bs-theme="dark"] .project.climate { background: #1f4263; }
+.stripes { display: block; width: 100%; height: clamp(4.5rem, 9vw, 7rem); }
 .project h2 { font-size: clamp(1.625rem, 1.3rem + 1.2vw, 2.125rem); font-weight: 700; }
 .project h2 a { color: inherit; text-decoration: none; }
 .project h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 1rem; }
