@@ -88,7 +88,7 @@
   "label": "Domini Advisor Trust",
   "note": "Sponsorship agreement, 2005",
   "source_id": "dominiadvisortrust02182005ex99h2sponsorshipagreement",
-  "origin": "Qwen2.5 1.5B and notice rules",
+  "origin": "Qwen2.5 7B and notice rules",
   "pages": [
    {
     "page": 1,
@@ -181,7 +181,7 @@
   "label": "Logan's Roadhouse",
   "note": "Sponsorship agreement, 1998. The withheld date is right, but the checker did not recognise the wording “24th day of February, 1998”.",
   "source_id": "logansroadhouseinc03271998ex1017sponsorshipagreement",
-  "origin": "Qwen2.5 1.5B and notice rules",
+  "origin": "Qwen2.5 7B and notice rules",
   "pages": [
    {
     "page": 1,
@@ -208,7 +208,7 @@
      "Logan's Roadhouse, Inc."
     ],
     "agreement_date": null,
-    "governing_law": "State of Tennessee",
+    "governing_law": "Tennessee",
     "renewal_notice_period": null
    },
    "fields": {
@@ -247,8 +247,8 @@
     },
     "governing_law": {
      "status": "verified",
-     "value": "State of Tennessee",
-     "candidate": "State of Tennessee",
+     "value": "Tennessee",
+     "candidate": "Tennessee",
      "evidence": {
       "page": 4,
       "quote": "governed by the laws of the State of Tennessee"
@@ -271,7 +271,7 @@
   "label": "Federated Investment Management",
   "note": "Services agreement, 2004. The withheld date is right, but the checker did not recognise the wording “dated and effective as of”.",
   "source_id": "federatedgovernmentincomesecuritiesinc04282020ex99servagreeservicesagreement",
-  "origin": "Qwen2.5 1.5B and notice rules",
+  "origin": "Qwen2.5 7B and notice rules",
   "pages": [
    {
     "page": 1,
@@ -298,7 +298,7 @@
      "FEDERATED ADVISORY SERVICES COMPANY"
     ],
     "agreement_date": null,
-    "governing_law": "Commonwealth of Pennsylvania",
+    "governing_law": "Pennsylvania",
     "renewal_notice_period": null
    },
    "fields": {
@@ -337,8 +337,8 @@
     },
     "governing_law": {
      "status": "verified",
-     "value": "Commonwealth of Pennsylvania",
-     "candidate": "Commonwealth of Pennsylvania",
+     "value": "Pennsylvania",
+     "candidate": "Pennsylvania",
      "evidence": {
       "page": 2,
       "quote": "governed by and construed in accordance with the laws of the Commonwealth of Pennsylvania"
@@ -359,9 +359,9 @@
  },
  {
   "label": "Cardlytics and Bank of America",
-  "note": "Product licence schedule. The model proposed a date that these pages do not support, and it was withheld.",
+  "note": "Product licence schedule. The names were withheld because the model added “Inc.”, which the opening sentence of this contract leaves out after “Cardlytics”.",
   "source_id": "cardlyticsinc20180112s1ex101611002987ex1016maintenanceagreement4",
-  "origin": "Qwen2.5 1.5B and notice rules",
+  "origin": "Qwen2.5 7B and notice rules",
   "pages": [
    {
     "page": 1,
@@ -383,10 +383,7 @@
   "audit": {
    "accepted": {
     "document_name": null,
-    "parties": [
-     "Bank of America",
-     "Cardlytics"
-    ],
+    "parties": null,
     "agreement_date": null,
     "governing_law": null,
     "renewal_notice_period": null
@@ -400,27 +397,21 @@
      "reason": "no_supported_page_witness"
     },
     "parties": {
-     "status": "verified",
-     "value": [
-      "Bank of America",
-      "Cardlytics"
-     ],
-     "candidate": [
-      "Bank of America",
-      "Cardlytics"
-     ],
-     "evidence": {
-      "page": 1,
-      "quote": "by and between Bank of America, N.A. (“Bank of America”) and Cardlytics"
-     },
-     "reason": null
-    },
-    "agreement_date": {
      "status": "unsupported",
      "value": null,
-     "candidate": "2018-01-12",
+     "candidate": [
+      "Bank of America, N.A.",
+      "Cardlytics, Inc."
+     ],
      "evidence": null,
      "reason": "no_supported_page_witness"
+    },
+    "agreement_date": {
+     "status": "missing",
+     "value": null,
+     "candidate": null,
+     "evidence": null,
+     "reason": "explicit_null"
     },
     "governing_law": {
      "status": "missing",
@@ -439,8 +430,6 @@
    },
    "unexpected_fields": []
   },
-  "withheld": {
-   "governing_law": "United States"
-  }
+  "withheld": {}
  }
 ]

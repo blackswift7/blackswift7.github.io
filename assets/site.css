@@ -102,7 +102,7 @@ h2 { letter-spacing: -.01em; }
 .picker { display: grid; gap: .375rem; }
 .picker .btn { text-align: start; }
 .answer { letter-spacing: -.01em; }
-.table-numbers td:last-child { text-align: end; white-space: nowrap; }
+.table-numbers :is(td, th):not(:first-child) { text-align: end; white-space: nowrap; }
 .table { --bs-table-bg: transparent; }
 @media (max-width: 767.98px) { .picker.questions { max-height: 17rem; overflow: auto; padding: 4px; margin: -4px; } }
 li::marker { font-variant-numeric: normal; }

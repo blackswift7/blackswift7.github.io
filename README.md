@@ -1,6 +1,6 @@
 # My projects
 
-Live site: https://blackswift7.github.io/parastook.github.io/
+Live site: https://blackswift7.github.io/
 
 A static site with demos of three projects. It shows saved results from the first two and links to the live demo of the third:
 

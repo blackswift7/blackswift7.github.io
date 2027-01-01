@@ -44,19 +44,19 @@
         <ol class="prose">
           <li class="mb-2">Text is read from the PDF, or from page images with OCR.</li>
           <li class="mb-2">The most relevant passages for each field are selected from the whole contract.</li>
-          <li class="mb-2">A small local language model fills in four fields. Text rules find the renewal notice.</li>
+          <li class="mb-2">A local 7B language model fills in four fields. Text rules find the renewal notice.</li>
           <li>Each value is checked against the contract. Values without support are withheld.</li>
         </ol>
         <a class="btn btn-primary" href="https://github.com/blackswift7/document-intelligence-pipeline">View the code on GitHub</a>
       </section>
-      <section class="col-lg-6"><h2 class="h4 mb-3">Results on 40 development contracts</h2>
-        <table class="table table-numbers"><thead class="visually-hidden"><tr><th scope="col">Measure</th><th scope="col">Result</th></tr></thead><tbody>
-          <tr><td>F1, first version</td><td>58.8%</td></tr>
-          <tr><td>F1, current version</td><td>74.1%</td></tr>
-          <tr><td>Precision, current version</td><td>74.6%</td></tr>
-          <tr><td>Recall, current version</td><td>73.6%</td></tr>
+      <section class="col-lg-6"><h2 class="h4 mb-3">Final test on 102 held-out contracts</h2>
+        <table class="table table-numbers"><thead><tr><th scope="col">Measure</th><th scope="col">First version</th><th scope="col">Now</th></tr></thead><tbody>
+          <tr><td>F1</td><td>58.6%</td><td>78.3%</td></tr>
+          <tr><td>Precision</td><td>58.6%</td><td>80.3%</td></tr>
+          <tr><td>Recall</td><td>58.5%</td><td>76.5%</td></tr>
+          <tr><td>Wrong answers</td><td>158</td><td>72</td></tr>
         </tbody></table>
-        <p class="text-body-secondary prose mb-0">About a quarter of the answers are still wrong, so a person should review them. The current version has not been run on the 102 held-out contracts.</p>
+        <p class="text-body-secondary prose mb-0">These contracts were kept aside during development and used once. The scores measure the extracted answers, before the page-text check shown above. About one answer in five is still wrong, so a person should review them. <a href="https://github.com/blackswift7/document-intelligence-pipeline/blob/main/docs/results.md">Method and full results</a></p>
       </section>
     </div>
     <p class="small text-body-secondary prose mt-5 mb-0">Contract text comes from <a href="https://www.atticusprojectai.org/cuad/">CUAD v1</a> by The Atticus Project, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The text was extracted from the PDFs, and the extracted fields were added. A fifth four-page contract is left out because it contains a consultant's address.</p>
